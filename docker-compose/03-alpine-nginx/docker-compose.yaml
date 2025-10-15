@@ -1,0 +1,9 @@
+services:
+  nginx:
+    image: nginx
+
+  alpine:
+    image: alpine
+    command: "wget -O- http://nginx"
+    depends_on:
+      - nginx

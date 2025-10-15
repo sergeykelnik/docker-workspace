@@ -1,0 +1,12 @@
+services:
+  nginx:
+    image: nginx
+
+  alpine:
+    image: alpine
+    command: "wget -O index.html http://nginx"
+    depends_on:
+      - nginx
+    working_dir: /usr/bin/html
+    volumes:
+      - ./files:/usr/bin/html

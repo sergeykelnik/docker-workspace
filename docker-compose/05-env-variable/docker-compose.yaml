@@ -1,0 +1,6 @@
+services:
+  squared:
+    image: gigamonsterrr/java-squared:0.1
+    environment:
+      #- NUMBER=${NUM} 
+      - NUMBER=${NUMB:-5} # default value if NUMB is not set

@@ -1,0 +1,5 @@
+services:
+  squared:
+    image: gigamonsterrr/java-squared:0.1
+    environment:
+      - NUMBER=5

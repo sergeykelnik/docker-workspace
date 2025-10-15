@@ -1,0 +1,7 @@
+#gigamonsterrr/java-squared:0.1
+#gigamonsterrr/java-squared:latest
+#80
+
+services:
+  nginx:
+    image: nginx:latest
